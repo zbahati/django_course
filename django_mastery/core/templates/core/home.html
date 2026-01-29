@@ -8,7 +8,27 @@
 
   <ul>
     {% for skill in skills %}
-      <li>{{ skill }}</li>
+      <li>
+        <span>{{ skill.name }}({{ skill.level }})</span>
+        {% if user.is_authenticated %}
+          <a href="{% url 'edit_skill' skill.id %}">Edit</a>
+          <a href="{% url 'delete_skill' skill.id %}">Delete</a>
+        {% endif %}
+      </li>
+    {% endfor %}
+  </ul>
+  <hr />
+
+  <h2>My Language Skills</h2>
+  <ul>
+    {% for language in languagespeaks %}
+      <li>
+        <span>{{ language.name }}-- {{ language.level }}</span>
+        {% if user.is_authenticated %}
+          <a href="{% url 'edit_language' language.id %}">Edit</a>
+          <a href="{% url 'delete_language' language.id %}">Delete</a>
+        {% endif %}
+      </li>
     {% endfor %}
   </ul>
 {% endblock %}
