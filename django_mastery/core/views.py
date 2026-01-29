@@ -3,13 +3,11 @@ from django.shortcuts import render
 
 def home(request):
   skills = ["Python", "Django", "Flask"]
-  
-  return render(request, 'core/home.html',{'skills': skills})
+  title = "Django PROJECT"
+  return render(request, 'core/home.html',{'skills': skills, 'head_title': title})
 
 def about(request):
   return render(request, 'core/about.html')
 
 def contact(request):
-  infos = ["Bahati", 20, "Rubavu", 'Gisenyi', "ITUZE"]
-  
-  return render(request, 'core/contact.html', {'infos': infos})
+  return render(request, 'core/contact.html')

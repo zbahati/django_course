@@ -1,12 +1,14 @@
-<!DOCTYPE html>
-<html>
-  <head></head>
+{% extends 'core/base.html' %}
+{% block title %}
+  Home
+{% endblock %}
 
-  <body>
-    <ul>
-      {% for skill in skills %}
-        <li>{{ skill }}</li>
-      {% endfor %}
-    </ul>
-  </body>
-</html>
+{% block content %}
+  <h2>My Skills</h2>
+
+  <ul>
+    {% for skill in skills %}
+      <li>{{ skill }}</li>
+    {% endfor %}
+  </ul>
+{% endblock %}

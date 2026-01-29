@@ -1,14 +1,10 @@
-<!DOCTYPE html>
-<html>
+{% extends 'core/base.html' %}
+{% block title %}
+  About
+{% endblock %}
 
-<head>
-    <title>About</title>
-</head>
-
-<body>
-    <h1>About Page</h1>
-    <p>This is the about page.</p>
-    <a href="/">Back Home</a>
-</body>
-
-</html>
+{% block content %}
+  <h2>About Page</h2>
+  <hr />
+  <a href="/">Back to Home</a>
+{% endblock %}
